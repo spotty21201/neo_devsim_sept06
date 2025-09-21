@@ -1,0 +1,18 @@
+# Python virtual environments
+.venv/
+api/.venv/
+
+# Node/Vite artefacts
+node_modules/
+web/node_modules/
+web/.vite/
+
+# Build outputs (keep tracked dist by restoring from git when needed)
+web/dist/assets/index-*.js
+web/dist/assets/index-*.css
+web/dist/assets/plotly.min-*.js
+web/dist/favicon.svg
+
+# Misc
+.DS_Store
+__pycache__/
